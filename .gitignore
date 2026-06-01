@@ -1,0 +1,60 @@
+# Secrets and credentials — never committed
+.env
+.env.*
+*.pem
+*.key
+*.crt
+credentials.json
+service-account*.json
+
+# Terraform — state and environment values
+terraform.tfvars
+**/environments/*.tfvars
+*.tfstate
+*.tfstate.backup
+.terraform/
+.terraform.lock.hcl
+
+# IDE and editor
+.vscode/
+.idea/
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+.coverage
+htmlcov/
+*.egg-info/
+dist/
+build/
+venv/
+.venv/
+env/
+
+# Docker
+.docker/
+
+# AI assistant context files
+CLAUDE.md
+AGENTS.md
+.cursorrules
+.cursor/
+.aider*
+copilot-*
+
+# Developer scratch and notes
+scratch/
+notes/
+TODO.md
+plans/
+
+# Logs and temporaries
+*.log
+*.bak
+*.tmp
